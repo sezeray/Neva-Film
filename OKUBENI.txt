@@ -1,0 +1,9 @@
+NEVA FILM web sitesi
+
+Önizleme: index.html dosyasına çift tıklayın.
+WhatsApp ve Instagram: ayarlar.js dosyasında (şu an doldurulu).
+Yayına alma: Bu klasörün içeriğini barındırma hizmetinize yükleyin.
+Alan adınız belli olunca paylaşım görseli (og:image) tam adresle güncellenmelidir.
+Yazı tipleri Google Fonts üzerinden yüklenir.
+
+İletişim kutusu: site.js içinde. Metni "Tarihiniz belli mi?" bölümünden değiştirebilirsiniz. İletişim ve 404 sayfalarında çıkmaz.
